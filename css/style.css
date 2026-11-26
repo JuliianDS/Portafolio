@@ -17,18 +17,9 @@ body {
     width: 100%;
 }
 
-.grid-portafolio {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    padding: 20px;
-    max-width: 1200px;
-    margin: 0 auto;
-}
 
-.panel {
-    display: flex;
-    flex-direction: column;
+
+.panel {    
     background-color: rgba(0, 0, 0, 0.4);
     backdrop-filter: blur(4px);
     color: white;
@@ -72,24 +63,12 @@ body {
 }
 
 .proyectos {
-    color: rgb(6, 94, 226);
-    flex-direction: column;
-    text-align: center;
+    color: rgb(6, 94, 226);    
     max-width: 1200px;
-    margin: 20px;
+    
 
 
-    img {
-        max-width: 400px;
-    }
-
-    td {
-        color: white;
-        vertical-align: top;
-        width: 50%;
-        padding: 10px;
-    }
-
+   
     h3 {
         color: rgb(6, 94, 226);
     }
@@ -99,11 +78,3 @@ body {
     border: 1px;
 }
 
-.card {
-    background-color: rgba(0, 0, 0, 0.8) !important;
-    /* Tu color oscuro */
-    color: #ffffff !important;
-    /* Texto blanco */
-    border: 1px solid #333333 !important;
-    border-radius: 8px;
-}
